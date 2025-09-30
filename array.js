@@ -4,7 +4,7 @@ console.log(names);
 document.getElementById("AddNumber").addEventListener("click",function() {
     let lastNum = names[names.length-1];
     names.push(lastNum+1);
-    console.log(names);
+    console.log(names); 
 });
 document.getElementById("DelNumber").addEventListener("click", function() {
     if (names.length > 0) {
